@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane fx:id="rootPane"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ass2.StudentController">
+
+    <!-- ================= LEFT DESIGN PANEL ================= -->
+    <left>
+        <VBox spacing="10" style="-fx-padding: 15;">
+
+            <Label text="Design Tools"/>
+
+            <CheckBox fx:id="boldCheck" text="Bold"/>
+            <CheckBox fx:id="italicCheck" text="Italic"/>
+
+            <RadioButton fx:id="redColor" text="Red"/>
+            <RadioButton fx:id="greenColor" text="Green"/>
+            <RadioButton fx:id="blueColor" text="Blue"/>
+
+            <Label text="Font Size"/>
+            <ComboBox fx:id="fontSizeCombo"/>
+
+            <Label text="Custom Color"/>
+            <ColorPicker fx:id="colorPicker"/>
+
+        </VBox>
+    </left>
+
+    <!-- ================= CENTER FORM ================= -->
+    <center>
+        <VBox spacing="12" style="-fx-padding: 15;">
+
+            <Label text="Student Registration System"/>
+
+            <TextField fx:id="nameField" promptText="Enter Name"/>
+
+            <HBox spacing="10">
+                <RadioButton fx:id="maleRadio" text="Male"/>
+                <RadioButton fx:id="femaleRadio" text="Female"/>
+            </HBox>
+
+            <HBox spacing="10">
+
+                <ListView fx:id="availableList" prefWidth="150" prefHeight="120"/>
+
+                <Button fx:id="moveButton" text=">>"/>
+
+                <ListView fx:id="selectedList" prefWidth="150" prefHeight="120"/>
+
+            </HBox>
+
+            <Button fx:id="saveButton" text="Save"/>
+
+            <Label fx:id="messageLabel" textFill="red"/>
+
+        </VBox>
+    </center>
+
+    <!-- ================= RIGHT LIST ================= -->
+    <right>
+        <VBox spacing="10" style="-fx-padding: 15;">
+
+            <Label text="Saved Students"/>
+
+            <ListView fx:id="studentsList" prefWidth="200" prefHeight="300"/>
+
+        </VBox>
+    </right>
+
+</BorderPane>

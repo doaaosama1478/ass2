@@ -1,0 +1,76 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jun 12, 2026, 6:40:02 PM
+    Author     : hp
+*/
+/* ====== ROOT STYLE ====== */
+.root {
+    -fx-background-color: #f4f6f8;
+    -fx-font-family: "Segoe UI";
+}
+
+/* ====== LABELS ====== */
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+}
+
+/* ====== TITLE ====== */
+.label:contains("Student") {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* ====== BUTTONS ====== */
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12 6 12;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* Save Button */
+#saveButton {
+    -fx-background-color: #2ecc71;
+    -fx-font-weight: bold;
+}
+
+#saveButton:hover {
+    -fx-background-color: #27ae60;
+}
+
+/* ====== TEXT FIELD ====== */
+.text-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #bdc3c7;
+}
+
+/* ====== LIST VIEW ====== */
+.list-view {
+    -fx-background-radius: 8;
+    -fx-border-color: #dcdde1;
+}
+
+/* ====== CHECKBOX & RADIO ====== */
+.check-box, .radio-button {
+    -fx-font-size: 13px;
+}
+
+/* ====== LEFT PANEL ====== */
+.vbox {
+    -fx-background-color: #ffffff;
+    -fx-padding: 15;
+}
+
+/* ====== BORDER PANELS ====== */
+.border-pane {
+    -fx-padding: 10;
+}
